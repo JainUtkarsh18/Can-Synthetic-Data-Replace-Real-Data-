@@ -6,6 +6,8 @@ The project investigates synthetic image generation, image quality, diversity, d
 
 It demonstrates an end-to-end experimental framework combining generative modelling, deep learning, statistical evaluation, and synthetic data analysis.
 
+### For the output zip file, visit my Kaggle Notebook.
+
 ---
 
 ## Kaggle Notebook
