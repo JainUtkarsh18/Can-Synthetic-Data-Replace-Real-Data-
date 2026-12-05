@@ -2,7 +2,7 @@
 
 A comprehensive generative AI benchmarking project for evaluating whether synthetic images can effectively supplement or replace real training data.
 
-The project investigates synthetic image generation, image quality, diversity, distribution fidelity, downstream classification performance, data efficiency, and robustness using multiple generative architectures and controlled experiments.
+The project investigates synthetic image generation, image quality, diversity, distribution fidelity, downstream classification performance, data efficiency, and robustness using multiple generative architectures and controlled experiments. 
 
 It demonstrates an end-to-end experimental framework combining generative modelling, deep learning, statistical evaluation, and synthetic data analysis.
 
